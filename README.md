@@ -22,8 +22,8 @@ Located at `/debut-prize-configurator` - An interactive tool for exploring the c
 ### National Rice Dish Creator
 Located at `/rice-field` - An interactive morphological field for national rice dishes: sixteen parameters, 130 dishes, built to explore what the world's rice traditions do and roll combinations none of them have tried. Pure client-side HTML/CSS/JS, no build step or API required.
 
-### Songs from Old Texts
-Located at `/songs` - Lyrics and short notes for a first batch of twelve songs adapted from old Celtic, Norse and Welsh texts in the public domain. A single static HTML page.
+### Fire in the Head
+Located at `/songs` - *Fire in the Head: Old Celtic and Nordic Songs Reforged*. Lyrics and short notes for a first batch of twelve songs adapted from old Celtic, Norse and Welsh texts in the public domain. A single static HTML page.
 
 ## Swadesh and Phrases deployment
 
